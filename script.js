@@ -30,7 +30,7 @@
     "offer.main.i5": "Hosting included, no yearly fees",
     "offer.main.i6": "A short walkthrough, so you can edit your text and photos yourself",
     "offer.once": "one-time price",
-    "pricing.vat": "The prices shown are what you pay: VAT not applicable (French tax code, art. 293 B).",
+    "pricing.vat": "Net prices: VAT not applicable (French tax code, art. 293 B).",
     "offer.optionsTitle": "Options",
     "offer.o1.t": "Bilingual version",
     "offer.o1.d": "The site in French and a second language.",
