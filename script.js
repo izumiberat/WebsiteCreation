@@ -78,6 +78,10 @@
     "faq.a2": "Yes, for text and photos. I show you how at handover. For bigger changes, I can handle them with the monthly support option, or on a quote.",
     "faq.q3": "Are there yearly costs?",
     "faq.a3": "Hosting is included, with no yearly fees. Only the domain name renews each year, usually for less than €20. It’s in your name: the site belongs to you.",
+    "faq.q6": "How does payment work?",
+    "faq.a6": "A 30% deposit when you sign the quote, and the rest when the site goes live. For the essential website, that’s €147, then €343.",
+    "faq.q7": "With online payments, who pays the card fees?",
+    "faq.a7": "Your organisation does, directly to the payment service, which takes them from each transaction. Stripe, for example, charges 1.5% + €0.25 for a standard European card. The account is in your name, and I take no commission.",
     "faq.q4": "What if I have no text or photos?",
     "faq.a4": "We prepare them together after a conversation. A few photos taken with your phone are often enough.",
     "faq.q5": "Will my site be found on Google?",
@@ -87,6 +91,7 @@
     "contact.lead": "Tell me in a few lines what you do and what the site should show. I’ll send you a free quote within one working day.",
     "contact.or": "Would you rather talk it through?",
     "contact.call": "Book a free 30-minute call",
+    "contact.tel": "By phone:",
     "contact.mail": "By email:",
 
     "form.name": "Your name",
