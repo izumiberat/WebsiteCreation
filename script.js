@@ -1,11 +1,11 @@
-/* IzuTech web: language switch (French first, English available) and contact form. */
+/* IzuTech web: language switch (French first, English and Japanese available) and contact form. */
 (function () {
   "use strict";
 
   var EN = {
     "skip": "Skip to content",
     "navLabel": "Main navigation",
-    "langAria": "Passer en français",
+    "langAria": "Choose language",
     "nav.offer": "Pricing",
     "nav.work": "Examples",
     "nav.method": "How it works",
@@ -110,16 +110,122 @@
 
     "footer.where": "Websites for tradespeople, shops and associations. Pau, France.",
     "footer.ai": "Automation and custom tools for small businesses",
-    "footer.seniors": "Tech help for seniors (in French)",
+    "footer.seniors": "Tech help for seniors",
     "footer.events": "Event dashboards",
-    "footer.legal": "Legal notice and privacy (in French)",
+    "footer.legal": "Legal notice and privacy",
 
     "meta.title": "Websites for tradespeople, shops and associations in Pau · IzuTech",
     "meta.description": "A clear, fast website that works on phones. Fixed price of €490, online in 5 to 7 working days. Based in Pau, working across France."
   };
 
+  var JA = {
+    "skip": "本文へ",
+    "navLabel": "メインメニュー",
+    "langAria": "言語を選ぶ",
+    "nav.offer": "料金",
+    "nav.work": "制作例",
+    "nav.method": "進め方",
+    "nav.faq": "よくある質問",
+    "nav.cta": "見積を依頼",
+    "hero.kicker": "職人・お店・団体のためのウェブサイト。フランス・ポーを拠点に、訪問でもリモートでも対応します。",
+    "hero.title": "あなたの仕事が伝わるサイトを、5〜7営業日で公開。",
+    "hero.lead": "お客様はスマートフォンであなたを探しています。何をしているのか、どこにあるのか、どう連絡すればよいのかがすぐわかる、シンプルで速いサイトを作ります。料金は490ユーロの固定価格で、月額契約の義務はありません。",
+    "hero.cta": "無料見積を依頼する",
+    "hero.secondary": "制作したサイトを見る",
+    "hero.note": "見積は無料、契約の義務はありません。1営業日以内にお返事します。",
+    "offer.title": "料金",
+    "offer.lead": "最初からわかる固定価格です。オプションは必要なものだけお選びください。",
+    "offer.main.t": "基本サイト",
+    "offer.main.d": "見つけてもらい、連絡をもらうために必要なものがそろっています。",
+    "offer.main.i1": "5ページまで、または5つのセクションがある1ページ",
+    "offer.main.i2": "スマートフォン、タブレット、パソコンで読みやすく、表示も速い",
+    "offer.main.i3": "Google で見つけてもらうための基本：タイトル、説明文、営業時間、住所",
+    "offer.main.i4": "お問い合わせがメールで届くフォーム",
+    "offer.main.i5": "ホスティング込み、年間費用なし",
+    "offer.main.i6": "文章や写真をご自分で変更できるよう、使い方をご説明します",
+    "offer.once": "一回払い",
+    "pricing.vat": "表示価格は付加価値税（TVA）非課税です（フランス一般税法典 第293条B）。",
+    "offer.optionsTitle": "オプション",
+    "offer.o1.t": "2か国語版",
+    "offer.o1.d": "フランス語と、もうひとつの言語のサイト。",
+    "offer.o2.t": "オンライン決済",
+    "offer.o2.d": "会費、申し込み、少額の販売をカードで支払えるようにします。",
+    "offer.o3.t": "ロゴ制作",
+    "offer.o3.d": "シンプルなロゴを、必要なファイル形式でお渡しします。",
+    "offer.o4.t": "更新とサポート",
+    "offer.o4.d": "変更作業を代行し、ドメイン名の更新時期もお知らせします。契約期間の縛りはありません。",
+    "offer.perMonth": "月額30ユーロ",
+    "offer.domain": "ドメイン名（例：votre-entreprise.fr）は上記の料金に含まれません。お客様の名義で登録し、費用は通常年間20ユーロ未満で、登録会社に直接お支払いいただきます。",
+    "work.title": "制作したサイト",
+    "work.lead": "地元の3つの事業者・団体、3つの異なるニーズ。",
+    "work.visit": "サイトを見る（フランス語）",
+    "work.w1.kind": "園芸機械の修理、アリエージュ県",
+    "work.w1.d": "サービス内容、対応地域、営業時間、そして数クリックでできる見積依頼。",
+    "work.w2.kind": "保護者会、レザ＝シュル＝レーズ",
+    "work.w2.d": "年間行事、ダンスパーティーの申し込み、ご家族に役立つ情報。",
+    "work.w3.kind": "バスケットボールクラブ、カルラ＝ベル",
+    "work.w3.d": "チームの予定、会費、入会申し込み、クラブのスポンサー。",
+    "method.title": "進め方",
+    "method.s1.t": "まずお話を伺います",
+    "method.s1.d": "お電話または対面で、お仕事の内容、お客様、サイトに必要なことを確認し、確定見積をお出しします。",
+    "method.s2.t": "5〜7営業日でサイトを制作",
+    "method.s2.d": "文章と写真をお送りいただくか、一緒に準備します。",
+    "method.s3.t": "ご確認",
+    "method.s3.d": "公開前にサイトを見ていただき、ご指摘を反映します。",
+    "method.s4.t": "公開と使い方のご説明",
+    "method.s4.d": "お客様のドメイン名でサイトを公開します。小さな変更をご自分で行う方法もご説明します。",
+    "about.title": "サイトを作る人",
+    "about.role": "IzuTech",
+    "about.photoAlt": "ベラ・泉の写真",
+    "about.p1": "ベラ・泉（Izumi Bérat）です。エンジニアとして長年ITとウェブの仕事に携わり、ニューヨークのコロンビア大学ではWeb推進ディレクターを務めました。",
+    "about.p2": "現在は、職人、お店、団体のためのサイトを作っています。最初のご相談から公開まで窓口はひとつで、私が直接お答えします。",
+    "about.p3": "私が作るのはシンプルなサイトです。数分で更新して、すぐに本業に戻れます。",
+    "about.more": "主な仕事は、中小企業向けの自動化とオーダーメイドツールです：<a href=\"https://izutech.fr/\">izutech.fr</a>",
+    "faq.title": "よくある質問",
+    "faq.q1": "どれくらいの期間がかかりますか？",
+    "faq.a1": "最初のご相談のあと、文章と写真がそろってから5〜7営業日です。",
+    "faq.q2": "自分でサイトを変更できますか？",
+    "faq.a2": "はい、文章と写真は変更できます。納品時に方法をご説明します。大きな変更は、月額サポートまたは個別のお見積で承ります。",
+    "faq.q3": "毎年かかる費用はありますか？",
+    "faq.a3": "ホスティングは料金に含まれ、年間費用はありません。毎年更新が必要なのはドメイン名だけで、通常20ユーロ未満です。ドメインはお客様の名義で、サイトもお客様のものです。",
+    "faq.q6": "支払い方法は？",
+    "faq.a6": "見積へのご署名時に30％の前金、残りはサイトの公開時にお支払いいただきます。基本サイトの場合、147ユーロ、次に343ユーロです。",
+    "faq.q7": "オンライン決済のカード手数料は誰が払いますか？",
+    "faq.a7": "お客様の事業者・団体のご負担で、決済サービスが取引ごとに差し引きます。たとえば Stripe の場合、標準的な欧州のカードで1.5％＋0.25ユーロです。アカウントはお客様の名義で、私は手数料をいただきません。",
+    "faq.q4": "文章や写真がない場合は？",
+    "faq.a4": "お話を伺いながら一緒に準備します。スマートフォンで撮った写真が数枚あれば、たいてい十分です。",
+    "faq.q5": "Google で見つけてもらえますか？",
+    "faq.a5": "わかりやすいタイトル、住所、営業時間、速い表示など、Google が読み取りやすいように作ります。1位をお約束することはできません。それは誰にも正直には約束できないことです。",
+    "contact.title": "サイトについてお聞かせください",
+    "contact.lead": "お仕事の内容と、サイトで伝えたいことを数行で教えてください。1営業日以内に無料見積をお送りします。",
+    "contact.or": "話して相談したい方は",
+    "contact.call": "30分の無料相談を予約する",
+    "contact.tel": "電話：",
+    "contact.mail": "メール：",
+    "form.name": "お名前",
+    "form.email": "メールアドレス",
+    "form.phone": "電話番号",
+    "form.business": "業種",
+    "form.optional": "（任意）",
+    "form.businessPh": "例：パン屋、自動車整備、スポーツクラブ",
+    "form.message": "ご依頼の内容",
+    "form.messagePh": "お仕事の内容、サイトで見せたいもの、気になるオプションなど。",
+    "form.submit": "見積を依頼する",
+    "form.sending": "送信中…",
+    "form.ok": "ありがとうございます。ご依頼を受け付けました。1営業日以内にお返事します。",
+    "form.err": "送信できませんでした。contact@izutech.fr に直接ご連絡ください。",
+    "form.missing": "お名前、正しいメールアドレス、ご依頼の内容をご記入ください。",
+    "footer.where": "職人・お店・団体のためのウェブサイト。フランス・ポー。",
+    "footer.ai": "中小企業のための自動化とオーダーメイドツール",
+    "footer.seniors": "高齢者向けパソコン・スマホサポート",
+    "footer.events": "イベント用ダッシュボード",
+    "footer.legal": "法的情報とプライバシー",
+    "meta.title": "職人・お店・団体のためのウェブサイト制作（フランス・ポー） · IzuTech",
+    "meta.description": "スマートフォンで見やすく、わかりやすくて速いサイト。固定価格490ユーロ、5〜7営業日で公開。ポーを拠点にフランス全国に対応します。"
+  };
+
   var FR_EXTRA = {
-    "langAria": "Switch to English",
+    "langAria": "Choisir la langue",
     "navLabel": "Navigation principale",
     "form.sending": "Envoi en cours…",
     "form.ok": "Merci. Votre demande est bien partie. Je vous réponds sous 24 h ouvrées.",
@@ -157,14 +263,35 @@
     Object.keys(FR_EXTRA).forEach(function (k) { FR[k] = FR_EXTRA[k]; });
   }
 
+  var LANGS = ["fr", "en", "ja"];
+  function dictFor(lang) { return lang === "en" ? EN : lang === "ja" ? JA : FR; }
+
+  // Links to the other sites (and to the legal page) open in the language being read.
+  var SITES = {
+    "izutech.fr": { fr: "/?lang=fr", en: "/?lang=en", ja: "/?lang=ja" },
+    "web.izutech.fr": { fr: "/?lang=fr", en: "/?lang=en", ja: "/?lang=ja" },
+    "events.izutech.fr": { fr: "/?lang=fr", en: "/?lang=en", ja: "/?lang=ja" },
+    "interpretation.izutech.fr": { fr: "/?lang=fr", en: "/?lang=en", ja: "/?lang=ja" },
+    "play.izutech.fr": { fr: "/?lang=fr", en: "/?lang=en", ja: "/?lang=ja" },
+    "seniors.izutech.fr": { fr: "/", en: "/en/", ja: "/ja/" },
+    "travels.izutech.fr": { fr: "/fr/", en: "/", ja: "/ja/" },
+    "inspirations.izutech.fr": { fr: "/", en: "/en.html", ja: "/ja.html" }
+  };
+  function localizeLinks(lang) {
+    document.querySelectorAll('a[href^="https://"]').forEach(function (a) {
+      var site = SITES[a.hostname];
+      if (site) a.href = "https://" + a.hostname + site[lang];
+    });
+  }
+
   function t(key) {
-    var dict = current === "en" ? EN : FR;
+    var dict = dictFor(current);
     return dict[key] != null ? dict[key] : (FR[key] || "");
   }
 
   function apply(lang) {
-    current = lang === "en" ? "en" : "fr";
-    var dict = current === "en" ? EN : FR;
+    current = LANGS.indexOf(lang) > -1 ? lang : "fr";
+    var dict = dictFor(current);
     document.documentElement.lang = current;
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var v = dict[el.getAttribute("data-i18n")];
@@ -185,20 +312,23 @@
     if (dict["meta.title"]) document.title = dict["meta.title"];
     var md = document.querySelector('meta[name="description"]');
     if (md && dict["meta.description"]) md.setAttribute("content", dict["meta.description"]);
-    var btn = document.getElementById("lang-toggle");
-    if (btn) btn.textContent = current === "en" ? "FR" : "EN";
+    document.querySelectorAll("[data-lang]").forEach(function (b) {
+      b.hidden = b.getAttribute("data-lang") === current;
+    });
+    localizeLinks(current);
   }
 
-  // French unless the visitor asked for English, or their device is set to a language other than French.
+  // French unless the visitor asked for another language; otherwise Japanese for Japanese devices, English for other non-French devices.
   function initialLanguage() {
     var param = null;
     try { param = new URLSearchParams(window.location.search).get("lang"); } catch (e) {}
-    if (param === "en" || param === "fr") return param;
+    if (LANGS.indexOf(param) > -1) { store(false, param); return param; }
     var saved = store(true);
-    if (saved === "en" || saved === "fr") return saved;
+    if (LANGS.indexOf(saved) > -1) return saved;
     var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "fr"];
     var primary = String(langs[0] || "fr").toLowerCase();
-    return primary.indexOf("fr") === 0 ? "fr" : "en";
+    if (primary.indexOf("fr") === 0) return "fr";
+    return primary.indexOf("ja") === 0 ? "ja" : "en";
   }
 
   function setupForm() {
@@ -240,11 +370,12 @@
   function init() {
     captureFrench();
     apply(initialLanguage());
-    var btn = document.getElementById("lang-toggle");
-    if (btn) btn.addEventListener("click", function () {
-      var next = current === "en" ? "fr" : "en";
-      apply(next);
-      store(false, next);
+    document.querySelectorAll("[data-lang]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var next = b.getAttribute("data-lang");
+        apply(next);
+        store(false, next);
+      });
     });
     setupForm();
   }
